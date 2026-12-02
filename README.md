@@ -1,6 +1,6 @@
 # Integer-Exact Packed Solver Benchmark (v0.1)
 
-Reproducible side-by-side benchmarks comparing standard float64 stencil solvers against a **64-bit packed integer-exact solver** (0 conservation drift), backed by a machine-checked **Lean 4 proof (0 sorry)**.
+Reproducible side-by-side benchmarks comparing standard float64 stencil solvers (**1D Thermal Pipe** over 100,000 steps, **2D Chip Heat Grid** over 2,500 steps, and a **4-Channel Coupled Transport Core** over 100,000 steps) against a **64-bit packed integer-exact solver** (**1.74x–2.80x faster**, **3.77x–7.88x less memory**, **0 conservation drift**), backed by a machine-checked **Lean 4 proof (0 sorry)**.
 
 ## Measured Results (v0.1 — Single CPU Core, Pure Python Stdlib)
 
